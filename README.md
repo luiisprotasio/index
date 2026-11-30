@@ -18,7 +18,7 @@ Sinta-se a vontade para contribuir
 
 1. **[Basics]** — [Conceitos gerais que irão ser desenvolvidos, veja `/materiais/basics.md` ]
 2. **[Skills]** — [Lista de skills úteis, `materiais/skills`]
-3. **[Techs]** — [Técnicas de uso de IA - **WIP** - `materiais/techs`]
+3. **[Técnicas]** — [Técnicas de uso de IA — `materiais/técnicas`, incluindo [Spec-Driven Development (SDD)](materiais/técnicas/SDD/README.md)]
 
 ---
 
