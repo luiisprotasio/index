@@ -18,8 +18,9 @@ Sinta-se a vontade para contribuir
 
 1. **[Basics]** — [Conceitos gerais que irão ser desenvolvidos, veja `/materiais/basics.md` ]
 2. **[Using AI]** — [Guia sobre LLMs, escolha de modelos, BenchLM e níveis de *effort* — `materiais/using-ai`](materiais/using-ai/README.md)
-3. **[Skills]** — [Lista de skills úteis, `materiais/skills`]
-4. **[Técnicas]** — [Técnicas de uso de IA — `materiais/técnicas`, incluindo [Spec-Driven Development (SDD)](materiais/técnicas/SDD/README.md) e [Agent-Driven Development (ADD)](materiais/técnicas/ADD/README.md)]
+3. **[MCP e Conectores]** — [Como conectar seu agente a serviços externos — `materiais/mcp-conectores`](materiais/mcp-conectores/README.md)
+4. **[Skills]** — [Lista de skills úteis, `materiais/skills`]
+5. **[Técnicas]** — [Técnicas de uso de IA — `materiais/técnicas`, incluindo [Spec-Driven Development (SDD)](materiais/técnicas/SDD/README.md) e [Agent-Driven Development (ADD)](materiais/técnicas/ADD/README.md)]
 
 ---
 
