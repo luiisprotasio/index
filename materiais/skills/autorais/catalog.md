@@ -6,7 +6,7 @@ Sem mais delongas, ás skills:
 
 ## Scrum e facilitação
 
-### [`luiisprotasio/scrum-master`](https://github.com/luiisprotasio/scrum-master)
+### [`UFMGInformaticaJr/scrum-master`](https://github.com/UFMGInformaticaJr/scrum-master)
 
 Grupo autoral de skills voltado ao trabalho de Scrum Master.
 
@@ -23,5 +23,30 @@ Inputs necessários:
 Comando para adicionar todas as skills deste repositório:
 
 ```bash
-npx skills add luiisprotasio/scrum-master --skill '*'
+npx skills add UFMGInformaticaJr/scrum-master --skill '*'
+```
+## Soluções Digitais
+### [`UFMGInformaticaJr/scopium`](https://github.com/UFMGInformaticaJr/scopium)
+#### `using-scopium`
+Skill mãe do fluxo. Esta skill orquestra as demais subskills com confirmações rápidas entre etapas, garantindo um fluxo saudável e uma boa entrega.
+
+Fluxo disparado:
+`ranging` (até tudo estar modelado e sem desalinhamentos → `.scopium/raw/{project}-raw.md`) -> `writing-scope` (`.scopium/formatted/{project}.md`) -> `to-word` (`.scopium/word/{project}.docx`).
+
+#### `ranging`
+Skill responsável pela delimitação padronizada e segura do escopo. Conduz uma série de perguntas até que todas as informações estejam claras e modeladas sem exceção, salvando o escopo bruto em `.scopium/raw/{project}-raw.md`.
+
+#### `writing-scope`
+Skill que lê o escopo bruto gerado pelo `ranging` (`.scopium/raw/{project}-raw.md`) e o adapta aos modelos e exemplos padronizados, salvando o Markdown estruturado em `.scopium/formatted/{project}.md`.
+
+#### `to-word`
+Skill responsável por converter `.scopium/formatted/{project}.md` (ou outro Markdown compatível) em um Word formatado e padronizado em `.scopium/word/{project}.docx`. Esta skill tem pré-requisito Python 3.10 ou superior, Pandoc, PyYAML, `python-docx` e `docxtpl[subdoc]`. O agente irá solicitar a permissão antes de instalar localmente estas dependências.
+
+---
+
+## Instalação
+Comando para adicionar todas as skills deste repositório:
+
+```bash
+npx skills add UFMGInformaticaJr/scopium --skill '*'
 ```
